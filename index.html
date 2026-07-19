@@ -409,8 +409,7 @@ function enviarPedido() {
     if(!c || !p) return notification("INGRESA LOS DATOS REQUERIDOS");
     
     const textMsg = `Hola 1NCOG SOCIETY.\nQuiero realizar un pedido:\n\n🌍 País de origen: ${c}\n📦 Producto: ${p}`;
-    window.open replay = `https://wa.me/56920012710?text=${encodeURIComponent(textMsg)}`;
-    window.open(replay, '_blank');
+    window.open(`https://wa.me/56920012710?text=${encodeURIComponent(textMsg)}`, '_blank');
 }
 
 // FONDO ANIMADO MATRIX
